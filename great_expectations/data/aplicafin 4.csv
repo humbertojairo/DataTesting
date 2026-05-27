@@ -1,0 +1,101 @@
+id,nome_cliente,sexo_clie,idade_clie,tipo_aplicacao,valor_invest,data_invest,rendimento
+1,Lucas Anderson,M,45,CDI,1.000.00,14/02/2021,55.00
+2,Ethan Thompson,M,34,Poupanca,345.00,25/07/2021,54.00
+3,Noah Garcia,M,65,Acao,324.00,03/11/2021,60.00
+4,Mason Thomas,M,23,Fundos de investimento,300.00,19/05/2021,100.00
+5,Benjamin Davis,M,23,LCA,433.00,06/09/2021,200.00
+6,Alexander Robinson,M,34,CDI,333.00,27/03/2021,300.00
+7,James Lewis,M,18,Poupanca,543.00,10/08/2021,400.00
+8,William Turner,M,54,Acao,500.00,22/12/2021,100.00
+9,Michael Rodriguez,M,75,Fundos de investimento,100.00,30/04/2021,23.00
+10,Elijah Scott,M,44,LCA,2.000.00,16/10/2021,300.00
+11,Daniel Walker,M,55,CDI,345.00,01/06/2021,400.00
+12,Matthew Green,M,77,Poupanca,877.00,12/11/2021,100.00
+13,Jackson Phillips,M,22,Acao,234.00,28/02/2021,40.00
+14,Benjamin Stewart,M,45,Fundos de investimento,432.00,09/07/2021,400.00
+15,David Turner,M,45,LCA,400.00,23/01/2021,100.00
+16,Joseph Reed,M,34,Fundos de investimento,344.00,14/06/2021,23.00
+17,Samuel Cook,M,65,LCA,200.00,04/09/2021,300.00
+18,Christopher Morgan,M,23,Fundos de investimento,430.00,17/03/2021,400.00
+19,Andrew Morris,M,23,LCA,1.000.00,02/08/2021,100.00
+20,Gabriel Price,M,34,Poupanca,345.00,21/12/2021,40.00
+21,Henry Wood,M,18,Acao,324.00,06/05/2021,100.00
+22,Daniel Bennett,M,54,Fundos de investimento,300.00,18/10/2021,200.00
+23,Anthony Ward,M,75,Poupanca,433.00,27/04/2021,300.00
+24,Joshua Ross,M,44,Acao,333.00,11/09/2021,400.00
+25,Christopher Evans,M,55,Fundos de investimento,543.00,25/01/2021,100.00
+26,Sebastian Brooks,M,77,CDI,500.00,08/06/2021,23.00
+27,Caleb Richardson,M,22,Poupanca,100.00,19/11/2021,300.00
+28,Nathan Coleman,M,45,Acao,2.000.00,03/03/2021,400.00
+29,Ryan Parker,M,45,Fundos de investimento,345.00,15/07/2021,100.00
+30,Christian Foster,M,34,LCA,877.00,29/01/2021,100.00
+31,Aaron Butler,M,65,CDI,234.00,12/06/2021,200.00
+32,Jonathan Cox,M,23,CDI,432.00,05/10/2021,300.00
+33,Carter Watson,M,23,Poupanca,400.00,20/04/2021,400.00
+34,Oliver Diaz,M,34,Acao,344.00,09/09/2021,100.00
+35,Julian Long,M,18,Fundos de investimento,200.00,23/02/2021,23.00
+36,Josiah Perry,M,54,LCA,430.00,04/08/2021,300.00
+37,Charles Edwards,M,75,CDI,1.000.00,16/12/2021,400.00
+38,Jeremiah Cooper,M,44,CDI,345.00,31/03/2021,100.00
+39,Isaac Young,M,55,Poupanca,324.00,13/08/2021,100.00
+40,Eli Gray,M,77,Acao,300.00,27/02/2021,200.00
+41,Levi Peterson,M,22,Fundos de investimento,433.00,10/07/2021,300.00
+42,Connor Roberts,M,45,LCA,333.00,22/01/2021,400.00
+43,Dominic Reed,M,45,CDI,543.00,07/06/2021,100.00
+44,Hunter Murphy,M,34,Fundos de investimento,500.00,19/11/2021,23.00
+45,Thomas Morris,M,65,LCA,100.00,02/03/2021,300.00
+46,Grayson Ward,M,23,CDI,2.000.00,15/07/2021,400.00
+47,Adrian Bailey,M,23,Fundos de investimento,345.00,29/01/2021,100.00
+48,Landon Hughes,M,34,LCA,877.00,12/06/2021,400.00
+49,Isaiah Davis,M,18,CDI,234.00,26/10/2021,100.00
+50,Julian Adams,M,54,Fundos de investimento,432.00,09/05/2021,100.00
+51,Isabella Martinez,F,75,LCA,400.00,24/11/2021,200.00
+52,Sophia Adams,F,44,CDI,344.00,06/03/2021,300.00
+53,Olivia Wilson,F,55,Fundos de investimento,200.00,17/08/2021,400.00
+54,Ava Mitchell,F,77,LCA,430.00,30/12/2021,100.00
+55,Mia Hernandez,F,22,CDI,1.000.00,14/04/2021,400.00
+56,Charlotte Clark,F,45,CDI,345.00,25/09/2021,100.00
+57,Harper White,F,45,Poupanca,324.00,07/02/2021,100.00
+58,Amelia Young,F,34,Acao,300.00,20/06/2021,200.00
+59,Abigail Hall,F,65,Fundos de investimento,433.00,03/12/2021,300.00
+60,Emily Lewis,F,23,LCA,333.00,18/04/2021,400.00
+61,Elizabeth Hill,F,23,CDI,543.00,01/09/2021,100.00
+62,Sofia Wright,F,34,CDI,500.00,13/01/2021,300.00
+63,Avery Stewart,F,18,Poupanca,100.00,27/06/2021,400.00
+64,Victoria Patterson,F,54,Acao,2.000.00,10/12/2021,100.00
+65,Grace Baker,F,75,Fundos de investimento,345.00,23/04/2021,300.00
+66,Lily Cooper,F,44,LCA,877.00,06/09/2021,400.00
+67,Scarlett Reed,F,55,CDI,234.00,18/02/2021,100.00
+68,Stella Reed,F,77,CDI,432.00,02/07/2021,300.00
+69,Penelope Murphy,F,22,Poupanca,400.00,15/11/2021,400.00
+70,Chloe Parker,F,45,Acao,344.00,28/03/2021,100.00
+71,Zoey Collins,F,45,LCA,200.00,09/08/2021,400.00
+72,Eleanor Roberts,F,34,LCA,430.00,22/12/2021,100.00
+73,Hannah Murphy,F,65,LCA,1.000.00,04/05/2021,100.00
+74,Audrey Rivera,F,23,LCA,345.00,16/10/2021,200.00
+75,Layla Cooper,F,23,Poupanca,324.00,29/02/2021,300.00
+76,Ruby Wright,F,34,Acao,300.00,11/07/2021,400.00
+77,Nora Martinez,F,18,Poupanca,433.00,25/01/2021,100.00
+78,Aurora Morgan,F,54,Acao,333.00,07/06/2021,300.00
+79,Skylar Thompson,F,75,Poupanca,543.00,19/11/2021,400.00
+80,Paisley Turner,F,44,Acao,500.00,02/03/2021,100.00
+81,Madeline Adams,F,55,Poupanca,100.00,14/08/2021,400.00
+82,Ellie Wilson,F,77,Acao,2.000.00,28/12/2021,100.00
+83,Hazel Smith,F,22,Fundos de investimento,345.00,10/04/2021,100.00
+84,Isabelle Johnson,F,45,LCA,877.00,23/09/2021,200.00
+85,Gabriella Howard,F,45,CDI,234.00,05/02/2021,300.00
+86,Addison Mitchell,F,34,Fundos de investimento,432.00,17/06/2021,400.00
+87,Clara Ross,F,65,LCA,400.00,30/11/2021,100.00
+88,Violet Morris,F,23,CDI,344.00,13/03/2021,300.00
+89,Sophie Clark,F,23,CDI,200.00,26/07/2021,400.00
+90,Paisley Collins,F,34,Poupanca,430.00,08/12/2021,100.00
+91,Lucy Adams,F,18,Fundos de investimento,1.000.00,20/04/2021,200.00
+92,Maya Wright,F,54,LCA,345.00,03/09/2021,300.00
+93,Harper Robinson,F,75,CDI,324.00,15/01/2021,400.00
+94,Bella Thompson,F,44,Fundos de investimento,300.00,29/06/2021,100.00
+95,Eva Wilson,F,55,LCA,433.00,12/12/2021,300.00
+96,Mila Garcia,F,77,CDI,333.00,25/04/2021,400.00
+97,Maria Silva,F,22,CDI,543.00,07/09/2021,100.00
+98,Mariana Jose,F,45,Poupanca,500.00,19/03/2021,200.00
+99,Carla Santos,F,44,CDI,100.00,02/08/2021,300.00
+,,,,,,,
